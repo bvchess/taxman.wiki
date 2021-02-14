@@ -1,4 +1,4 @@
-Here's an overview of my algorithm for finding optimal solutions to taxman games:
+Here's a high-level overview of my algorithm for finding optimal solutions to taxman games:
 1. Represent the game as a graph
 2. Divide the graph into a series of smaller games
 3. Move numbers between the smaller games to find the highest possible score for the full game
