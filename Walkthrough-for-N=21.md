@@ -17,14 +17,14 @@ Associate numbers with no composites (source nodes in the graph) with their abbr
 ### Step 3
 Think of the frames as an ordered set of simpler but interdependent games.
 
-<img src="/bvchess/taxman/blob/master/img/n%3D21%20step%203%20frames.png" width=600px/>
+<img src="/bvchess/taxman/blob/master/img/n%3D21%20step%203%20frames.png" width=650px/>
 
 
 
 ### Step 4
 Eliminate sources that should not be taken as moves within each frame.  (A frame with more sources than factors is a sure indication that one or more sources must be eliminated.)  In this game 11, 13, and 17 are eliminated because they share their only factor with 19, and therefore only one of the four can be taken as a move.
 
-<img src="/bvchess/taxman/blob/master/img/n%3D21%20step%204%20eliminate%20impossible.png" width=600px/>
+<img src="/bvchess/taxman/blob/master/img/n%3D21%20step%204%20eliminate%20impossible.png" width=650px/>
 
 
 
@@ -32,19 +32,19 @@ Eliminate sources that should not be taken as moves within each frame.  (A frame
 Until it’s time to produce a full solution, ignore frames that cannot donate or accept factors.
 I call a frame _closed_ if it doesn’t have the freedom to donate or accept factors.
 
-<img src="/bvchess/taxman/blob/master/img/n%3D21%20step%205%20ignore%20closed.png" width=600px/>
+<img src="/bvchess/taxman/blob/master/img/n%3D21%20step%205%20ignore%20closed.png" width=650px/>
 
 
 
 ### Step 6
 Find an optimal set of factors to promote into moves in the next frame forward.  In order to be promoted, the
-donating hive must be able to make all of it's moves without the factor, and the receiving frame must be able to make all of it's moves and also make the new move.
+donating frame must be able to make all of it's moves without the factor, and the receiving frame must be able to make all of it's moves and also make the new move.
 
 In this case 9 is the best promotion because B cannot accept 10 and still take all sources as moves.  After
-promoting 9, all hives are closed.
+promoting 9, all frames are closed.
 
 
-<img src="/bvchess/taxman/blob/master/img/n%3D21%20step%206%20find%20promotions.png" width=350px/>
+<img src="/bvchess/taxman/blob/master/img/n%3D21%20step%206%20find%20promotions.png" width=300px/>
 
 
 ### Step 7
