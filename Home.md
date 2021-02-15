@@ -1,11 +1,9 @@
 ![game 10 move 3](/bvchess/taxman/blob/master/img/10.3.png)
 
-Taxman is a math game designed to teach students about factors and composites.  Here's an [introduction to the Taxman game](../The-Game).  
-
-Playing the game with larger numbers is a computational challenge.  To get a feel for the approach used by this program, here's
+Taxman is a math game designed to teach students about factors and composites.  Here's an [introduction to the game](../The-Game).  Playing the game with larger numbers is a computational challenge.  To get a feel for the approach used by this program, here's
 [a walkthrough of the primary algorithm playing the game N=21](../Walkthrough-for-N=21).
 
-In about 70% of cases an optimal solution for game N can be quickly derived from the optimal solution to game N-1.
+In about 70% of cases, an optimal solution for game N can be quickly derived from the optimal solution to game N-1.
 For games where an optimal solution is not as easy to find, the program takes advantage of the fact that the maximum
 feasible score for game N is no more than N larger than the optimal score for game N-1.  The program tries to find a
 solution totaling the maximum feasible score and, if none can be found, targets a score one less than that.  It
