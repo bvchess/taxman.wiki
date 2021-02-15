@@ -1,7 +1,7 @@
-This page illustrates the algorithm at work finding an optimal solution for the game N=21.
+This page illustrates the algorithm at work finding an optimal solution for the game N=21.  The numbers that will eventually be selected are shown with a heavier ring around them.
 
 ### Step 1
-Create a graph of maximal factors.  (The numbers that will eventually be selected are shown with a heavier ring around them.)
+Create a graph of maximal factors.
 
 <img src="/bvchess/taxman/blob/master/img/n%3D21%20step%201%20make%20graph.png" width=600px/>
 
