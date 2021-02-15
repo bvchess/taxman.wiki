@@ -1,4 +1,4 @@
-This page illustrates the algorithm at work finding an optimal solution for the game N=21.  The numbers that will eventually be selected are shown with a heavier ring around them.
+This page illustrates the algorithm at work finding an optimal solution for the game N=21.  The numbers that will eventually be selected as part of the solution are shown with a heavier ring around them.
 
 ### Step 1
 Create a graph of maximal factors.
