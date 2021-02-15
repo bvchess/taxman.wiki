@@ -38,7 +38,7 @@ I call a frame _closed_ if it doesn’t have the freedom to donate or accept fac
 
 ### Step 6
 Find an optimal set of factors to promote into moves in the next frame forward.  In order to be promoted, the
-donating frame must be able to make all of it's moves without the factor, and the receiving frame must be able to make all of it's moves and also make the new move.
+donating frame must be able to make all of its moves without the factor, and the receiving frame must be able to make all of its moves and also make the new move.
 
 In this case 9 is the best promotion because B cannot accept 10 and still take all sources as moves.  After
 promoting 9, all frames are closed.
