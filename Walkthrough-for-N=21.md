@@ -8,7 +8,7 @@ Create a graph of abbreviated factors.
 
 
 ### Step 2
-Associate numbers with no composites (source nodes in the graph) with their abbreviated factors.  I call these _frames_.  Note that the source nodes are source nodes because they're part of the upper half of the numbers, so they're the numbers we most want to take as moves.
+Associate numbers with no composites in the game (source nodes in the graph) with their abbreviated factors.  I call these _frames_.  Note that the source nodes are source nodes because they're part of the upper half of the numbers, so they're the numbers we most want to take as moves.
 
 <img src="/bvchess/taxman/blob/master/img/n%3D21%20step%202%20making%20frames.png" width=600px/>
 
