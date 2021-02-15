@@ -22,7 +22,7 @@ Think of the frames as an ordered set of simpler but interdependent games.
 
 
 ### Step 4
-Eliminate source nodes that should not be selected within each frame.  (A frame with more sources than factors is a sure indication that one or more sources must be eliminated.)  In this game 11, 13, and 17 are eliminated from frame A because they share their only factor with 19, and therefore only one of the four can be selected.  When this step is finished, all remaining source nodes within a frame can be selected (provided they are selected in the right order.)
+Eliminate source nodes that should not be selected within each frame.  (A frame with more sources than factors is a sure indication that one or more sources must be eliminated.)  In this game the numbers 11, 13, and 17 are eliminated from frame A because they share their only factor with 19, and therefore only one of the four can be selected.  When this step is finished, all remaining source nodes within a frame can be selected (provided they are selected in the right order.)
 
 <img src="/bvchess/taxman/blob/master/img/n%3D21%20step%204%20eliminate%20impossible.png" width=650px/>
 
@@ -37,7 +37,7 @@ Until it’s time to produce a full solution, ignore frames that have exactly as
 
 ### Step 6
 Find an optimal set of factors to promote into being sources in the next frame forward.  In order to be promoted, the
-donating frame must be able to make all of its selections without the factor, and the receiving frame must be able to use all of its sources as selections and also use the newly promoted source as a selection.
+donating frame must be able to use all of its sources as selections without using the factor as tax, and the receiving frame must be able to use all of its sources as selections and also use the newly promoted source as a selection.
 
 In this game frame C can give up any single one of its factors, but 9 is the best possible promotion because B cannot accept 10 and still select all of its sources.  After promoting 9, all frames are closed.
 
