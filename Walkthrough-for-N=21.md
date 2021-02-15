@@ -1,14 +1,14 @@
 This page illustrates the algorithm at work finding an optimal solution for the game N=21.
 
 ### Step 1
-Create a graph of abbreviated factors.
+Create a graph of abbreviated factors.  (The numbers that will eventually be used as moves are shown with a heavier ring around them.)
 
 <img src="/bvchess/taxman/blob/master/img/n%3D21%20step%201%20make%20graph.png" width=600px/>
 
 
 
 ### Step 2
-Associate numbers with no composites in the game (source nodes in the graph) with their abbreviated factors.  I call these _frames_.  Note that the source nodes are source nodes because they're part of the upper half of the numbers, so they're the numbers we most want to take as moves.
+Associate numbers with no composites in the game (source nodes in the graph) with their abbreviated factors.  I call these _frames_.  Note that all source nodes are part of the upper half of the numbers, so they're the numbers we most want to take as moves.
 
 <img src="/bvchess/taxman/blob/master/img/n%3D21%20step%202%20making%20frames.png" width=600px/>
 
@@ -22,26 +22,24 @@ Think of the frames as an ordered set of simpler but interdependent games.
 
 
 ### Step 4
-Eliminate sources that should not be taken as moves within each frame.  (A frame with more sources than factors is a sure indication that one or more sources must be eliminated.)  In this game 11, 13, and 17 are eliminated because they share their only factor with 19, and therefore only one of the four can be taken as a move.
+Eliminate sources that should not be taken as moves within each frame.  (A frame with more sources than factors is a sure indication that one or more sources must be eliminated.)  In this game 11, 13, and 17 are eliminated from frame A because they share their only factor with 19, and therefore only one of the four can be taken as a move.  When this step is finished, all remaining source nodes within a frame can be used as moves (provided the moves are made in the right order.)
 
 <img src="/bvchess/taxman/blob/master/img/n%3D21%20step%204%20eliminate%20impossible.png" width=650px/>
 
 
 
 ### Step 5
-Until it’s time to produce a full solution, ignore frames that cannot donate or accept factors.
-I call a frame _closed_ if it doesn’t have the freedom to donate or accept factors.
+Until it’s time to produce a full solution, ignore frames that have exactly as many factors as they need for all source nodes to be taken as moves.  I call a frame _closed_ if it has exactly the right number of factors.
 
 <img src="/bvchess/taxman/blob/master/img/n%3D21%20step%205%20ignore%20closed.png" width=650px/>
 
 
 
 ### Step 6
-Find an optimal set of factors to promote into moves in the next frame forward.  In order to be promoted, the
-donating frame must be able to make all of its moves without the factor, and the receiving frame must be able to make all of its moves and also make the new move.
+Find an optimal set of factors to promote into being sources in the next frame forward.  In order to be promoted, the
+donating frame must be able to make all of its moves without the factor, and the receiving frame must be able to use all of its sources as moves and also use the newly promoted source as a move.
 
-In this case 9 is the best promotion because B cannot accept 10 and still take all sources as moves.  After
-promoting 9, all frames are closed.
+In this case frame C can give up 9 or 10, but 9 is the only possible promotion because B cannot accept 10 and still take all sources as moves.  After promoting 9, all frames are closed.
 
 
 <img src="/bvchess/taxman/blob/master/img/n%3D21%20step%206%20find%20promotions.png" width=300px/>
