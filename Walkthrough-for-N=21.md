@@ -50,3 +50,10 @@ Create a complete solution by solving each frame in order from front (A) to back
 
 <img src="/bvchess/taxman/blob/master/img/n%3D21%20step%207%20solve%20in%20order.png" width=600px/>
 
+Frame solutions:
+A: 19  
+B: 9, 15, 21, 14  
+C: 18, 12, 20  
+D: 16
+
+Complete solution: 19, 9, 15, 21, 14, 18, 12, 20, 16
