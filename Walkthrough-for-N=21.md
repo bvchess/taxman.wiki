@@ -39,7 +39,7 @@ Until it’s time to produce a full solution, ignore frames that have exactly as
 Find an optimal set of factors to promote into being sources in the next frame forward.  In order to be promoted, the
 donating frame must be able to make all of its moves without the factor, and the receiving frame must be able to use all of its sources as moves and also use the newly promoted source as a move.
 
-In this game frame C can give up any single on of its factors, but 9 is the best possible promotion because B cannot accept 10 and still take all sources as moves.  After promoting 9, all frames are closed.
+In this game frame C can give up any single one of its factors, but 9 is the best possible promotion because B cannot accept 10 and still take all sources as moves.  After promoting 9, all frames are closed.
 
 
 <img src="/bvchess/taxman/blob/master/img/n%3D21%20step%206%20find%20promotions.png" width=300px/>
