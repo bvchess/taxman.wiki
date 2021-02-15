@@ -22,7 +22,7 @@ Think of the frames as an ordered set of simpler but interdependent games.
 
 
 ### Step 4
-Eliminate sources that should not be taken as moves within each frame.  (A frame with more sources than factors is a sure indication that one or sources must be eliminated.)  In this game 11 and 13 are eliminated because they share their only factor with 17, and therefore only one of the three can be taken as a move.
+Eliminate sources that should not be taken as moves within each frame.  (A frame with more sources than factors is a sure indication that one or more sources must be eliminated.)  In this game 11, 13, and 17 are eliminated because they share their only factor with 19, and therefore only one of the four can be taken as a move.
 
 <img src="/bvchess/taxman/blob/master/img/n%3D21%20step%204%20eliminate%20impossible.png" width=600px/>
 
