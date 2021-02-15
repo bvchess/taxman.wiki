@@ -38,10 +38,13 @@ I call a frame _closed_ if it doesn’t have the freedom to donate or accept fac
 
 ### Step 6
 Find an optimal set of factors to promote into moves in the next frame forward.  In order to be promoted, the
-donating hive must be able to do without the factor and the receiving frame must be able to accept it.
+donating hive must be able to make all of it's moves without the factor, and the receiving frame must be able to make all of it's moves and also make the new move.
+
+In this case 9 is the best promotion because B cannot accept 10 and still take all sources as moves.  After
+promoting 9, all hives are closed.
+
 
 <img src="/bvchess/taxman/blob/master/img/n%3D21%20step%206%20find%20promotions.png" width=350px/>
-
 
 
 ### Step 7
