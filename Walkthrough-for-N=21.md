@@ -1,0 +1,51 @@
+This page illustrates the algorithm at work finding an optimal solution for the game N=21.
+
+### Step 1
+Create a graph of abbreviated factors.
+
+<img src="/bvchess/taxman/blob/master/img/n%3D21%20step%201%20make%20graph.png" width=600px/>
+
+
+
+### Step 2
+Associate numbers with no composites (source nodes in the graph) with their abbreviated factors.  I call these _frames_.  Note that the source nodes are source nodes because they're part of the upper half of the numbers, so they're the numbers we most want to take as moves.
+
+<img src="/bvchess/taxman/blob/master/img/n%3D21%20step%202%20making%20frames.png" width=600px/>
+
+
+
+### Step 3
+Think of the frames as an ordered set of simpler but interdependent games.
+
+<img src="/bvchess/taxman/blob/master/img/n%3D21%20step%203%20frames.png" width=600px/>
+
+
+
+### Step 4
+Eliminate sources that should not be taken as moves within each frame.  (A frame with more sources than factors is a sure indication that one or sources must be eliminated.)  In this game 11 and 13 are eliminated because they share a common factor with 17, and only 17 can be taken as a move.
+
+<img src="/bvchess/taxman/blob/master/img/n%3D21%20step%204%20eliminate%20impossible.png" width=600px/>
+
+
+
+### Step 5
+Until it’s time to produce a full solution, ignore frames that cannot donate or accept factors.
+I call a frame _closed_ if it doesn’t have the freedom to donate or accept factors.
+
+<img src="/bvchess/taxman/blob/master/img/n%3D21%20step%205%20ignore%20closed.png" width=600px/>
+
+
+
+### Step 6
+Find an optimal set of factors to promote into moves in the next frame forward.  In order to be promoted, the
+donating hive must be able to do without the factor and the receiving frame must be able to accept it.
+
+<img src="/bvchess/taxman/blob/master/img/n%3D21%20step%206%20find%20promotions.png" width=350px/>
+
+
+
+### Step 7
+Create a complete solution by solving each frame in order from front (A) to back (D).
+
+<img src="/bvchess/taxman/blob/master/img/n%3D21%20step%207%20solve%20in%20order.png" width=600px/>
+
