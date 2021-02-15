@@ -2,8 +2,20 @@
 
 Here's an [introduction to the Taxman game](../The-Game).
 
-To get a feel for the approach used by this program, here's [a walkthrough of the primary algorithm playing the game N=21](../Walkthrough-for-N=21).
+To get a feel for the approach used by this program, here's
+[a walkthrough of the primary algorithm playingthe game N=21](../Walkthrough-for-N=21).
 
 
-In addition to the primary algorithm, I make use of the fact that, in many cases, the optimal solution to game N is closely related to the optimal solution for game N-1.  So before carrying out the algorithm, I look to see if the solution to N-1 can be reused.
+In about 70% of cases an optimal solution for game N can be quickly derived from the optimal solution to game N-1.
+For games where an optimal solution is not as easy to find, the program takes advantage of the fact that the maximum
+feasible score for game N is no more than N larger than the optimal score for game N-1.  The program tries to find a
+solution totaling the maximum feasible score and, if none can be found, targets a score one less than that.  It
+proceeds downward until a solution can be found.
+
+The program speeds up the search process for each potential solution total by decomposing the game into a series of simpler
+games (where a number is allowed to be a factor or a composite but not both). Optimal solutions to these simpler
+games can be found in polynomial time. Finding an optimal solution to the over-all game involves finding an optimal
+set of "promotions" that elevate a number from being a factor in one game to being a move in the next game. Identifying
+an optimal set of promotions takes an exponential amount of time in the worst case.
+
 
