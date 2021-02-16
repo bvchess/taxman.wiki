@@ -1,0 +1,3 @@
+* I've never seen an optimal game in which the player had to pay more than two factors of tax in order to make a selection.  Is it always true that the player should only pay one or two factors of tax for a selection, or is this an artifact of the values of N I've been exploring?  Maybe for larger values of N paying three or more factors of tax can be part of an optimal game.
+
+* In many cases it is possible to play an optimal game for N by adapting the optimal solution to game N-1.  When N is prime the optimal solution can always be adapted from the solution to N-1, but other than that, is there a pattern that predicts the games for which an optimal solution can be adapted from the previous solution?
