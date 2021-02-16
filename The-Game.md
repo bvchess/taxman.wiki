@@ -1,7 +1,7 @@
 Here are the rules of Taxman:
 * Create a pot of numbers from 1 to N.
-* Select a number from the pot, remove it from the pot, and add it to your score. The tax manthen claims all other
-factors of your number that are in the pot and adds these factors to his score. You may not select a number unless
+* Select a number from the pot, remove it from the pot, and add it to your score. The tax man then claims all
+factors of your number that are still in the pot and adds these factors to his score. You may not select a number unless
 the tax man will get to take at least one factor (you must always pay tax!)
 * Continue selecting numbers and paying tax until you cannot claim any more numbers.
 * The game ends with the tax man taking all remaining unclaimed numbers. You win if the sum of the numbers you have
