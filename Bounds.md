@@ -6,5 +6,5 @@ The optimal solution to game N, `opt(N)`, is greater than `opt(N-1)`.  You can u
 
 Play the selections in the solution to N-1 until the point at which N's last factor is about to be claimed by the taxman, then select N, then continue playing selections from the optimal solution to N-1 so long as each selection is legal (pays at least one factor as tax.)
 
-This procedure might cause you to skip at most one selection from the solution to N-1, but since N is larger than any of the numbers in the game N-1, the score for this adapted solution is higher.  Note this solution may or may not be optimal for game N, but by showing that a larger solution exists, we know that the optimal solution for N must be at least this large.
+This procedure might cause you to skip at most one selection from the solution to N-1, but since N is larger than any of the numbers in the game N-1, the score for this adapted solution is necessarily higher.  Note this solution may or may not be optimal for game N, but by showing that a larger solution exists, we know that the optimal solution for N must be at least this large.
 
