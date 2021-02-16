@@ -1,4 +1,4 @@
-Here are the rules of the game:
+Here are the rules of Taxman:
 * Create a pot of numbers from 1 to N.
 * Select a number from the pot, remove it from the pot, and add it to your score. The tax manthen claims all other
 factors of your number that are in the pot and adds these factors to his score. You may not select a number unless
