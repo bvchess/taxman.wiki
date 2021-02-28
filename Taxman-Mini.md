@@ -4,12 +4,30 @@ Taxman Mini is a simplified version of the taxman game that has the advantage th
 2. In the maximal factor graph, a vertex is allowed to have incoming edges or outgoing edges, but not both.
 3. The maximum depth of the maximal factor graph is 2. 
 
-With this constraint in mind, here's a recursive algorithm that will achieve an optimal score for a game of Taxman Mini under the further assumption that all composites can be selected by the player:
+With this constraint in mind, here's a recursive procedure that will achieve an optimal score for a game of Taxman Mini under the further assumption that all composites can be selected by the player.  If not all composites can be selected, the procedure raises an error.
 
     solve_mini(C: a set of composites, F: a set of factors):
         if C is empty:
             return an empty sequence
-        if C contains a number c that has only a single factor f in F:
+        else if C contains a number c that has only a single factor f in F:
             return c followed by solve_mini(C without c, F without f)
-        if F contains a number f that has only a single composite c in C:
+        else if F contains a number f that has only a single composite c in C:
             return solve_mini(C without c, F without f) followed by c
+        else:
+            ERROR: cannot select all members of C
+
+But how can we know if all composites can be selected?  Here's a procedure that answers the question by returning an optimal set of composites:
+
+    optimize_mini(C: a set of composites, F: a set of factors):
+    
+        let optC be an empty set
+        let rF be an empty set
+    
+        for c in C in descending order:
+            let rF2 be the union of rF and all minimal factors of c in F
+            let optC2 be the union of optC and c
+            if solve_mini(optC2, rF2) does not raise an error:
+                let optC be optC2
+                let rF be rF2
+
+        return optC
