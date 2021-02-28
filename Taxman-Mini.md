@@ -1,4 +1,4 @@
-Taxman Mini is a simplified version of the taxman game that has the advantage that an optimal solution can be found in polynomial time.  Taxman Mini has all the same rules as the regular Taxman game, but there is a constraint on the set of numbers you can use to play.  Here are four ways to state the constraint:
+Taxman Mini is a simplified version of the taxman game that has the advantage that an optimal solution can be found in polynomial time.  Taxman Mini has all the same rules as the regular Taxman game, but there is an additional constraint on the set of numbers you can use to play.  Here are four ways to state the constraint:
 1. Composites comprised of other composites are not allowed.
 1. The game must be played with a set of numbers that are prime relative to one another and a set of numbers that are composites that have the relative primes as maximal factors.
 2. In the maximal factor graph, a vertex is allowed to have incoming edges or outgoing edges, but not both.
