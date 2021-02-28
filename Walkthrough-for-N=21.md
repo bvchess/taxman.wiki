@@ -15,7 +15,7 @@ Associate numbers with no composites in the game (source nodes in the graph) wit
 
 
 ### Step 3
-Think of the frames as an ordered set of simpler but interdependent games.
+Think of the frames as an ordered set of simpler but interdependent games.  (I call this simpler game [Taxman Mini](/bvchess/taxman/wiki/Taxman-Mini).)
 
 <img src="/bvchess/taxman/blob/master/img/n%3D21%20step%203%20frames.png" width=650px/>
 
