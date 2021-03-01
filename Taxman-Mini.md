@@ -24,7 +24,7 @@ But how can we know if all potential selections can in fact be selected?  Here's
     
         for c in C in descending order:
             let rF2 be the union of rF and all maximal factors of c in F
-            let optC2 be the union of optC and c
+            let optC2 be the union of optC and {c}
             if solve_mini(optC2, rF2) does not raise an error:
                 let optC be optC2
                 let rF be rF2
