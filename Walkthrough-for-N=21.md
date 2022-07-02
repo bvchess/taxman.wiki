@@ -29,7 +29,7 @@ Eliminate source nodes that should not be selected within each frame.  (A frame 
 
 
 ### Step 5
-Until it’s time to produce a full solution, ignore frames that have exactly as many factors as they need for all source nodes to be selected.  I call a frame _closed_ if it has exactly the right number of factors.
+Until it’s time to produce a full solution, ignore frames that have exactly as many factors as they need for all source nodes to be selected.  I call a frame _closed_ if it has exactly the right number of factors.  At this point frames A and D are closed.
 
 <img src="/bvchess/taxman/blob/master/img/n%3D21%20step%205%20ignore%20closed.png" width=650px/>
 
