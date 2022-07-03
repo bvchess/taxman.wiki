@@ -15,7 +15,7 @@ With this constraint in mind, here's a recursive procedure that will output a se
         else:
             ERROR: cannot select all members of C using F
 
-But how can we know if all potential selections can in fact be selected?  Here's a procedure that returns the optimal subset of selections from a set of potential selections:
+But how can we know if all potential selections can in fact be selected?  Here's a procedure that returns the optimal subset of selections from a set of potential selections by greedily taking selections from largest to smallest:
 
     optimize_mini(C: a set of potential selections, F: a set of maximal factors):
     
