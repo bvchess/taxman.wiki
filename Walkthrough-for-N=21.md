@@ -37,7 +37,7 @@ Until it’s time to produce a full solution, ignore frames that have exactly as
 
 ### Step 6
 Find an optimal set of factors to promote into being sources in the next frame forward.  In order to be promoted, the
-donating frame must be able to use all of its sources as selections without using the factor as tax, and the receiving frame must be able to use all of its sources as selections and also use the newly promoted source as a selection.
+donating frame must be able to use all of its sources as selections without using the promoted factor as tax, and the receiving frame must be able to use all of its sources as selections and also use the newly promoted source as a selection.
 
 In this game frame C can give up any single one of its factors, but 9 is the best possible promotion because B cannot accept 10 and still select all of its sources.  After promoting 9, all frames are closed.
 
