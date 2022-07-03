@@ -8,7 +8,7 @@ Create a graph of [maximal factors](/bvchess/taxman/wiki/Definitions#maximal-fac
 
 
 ### Step 2
-Associate numbers with no composites in the game (source nodes in the graph) with their maximal factors.  I call these _frames_.  Note that all source nodes among the upper half of the numbers, so they're the numbers we most want to select.
+Associate numbers with no composites in the game (source nodes in the graph) with their maximal factors.  I call these _frames_.  Note that all source nodes are among the upper half of the numbers, so they're the numbers we most want to select.
 
 <img src="/bvchess/taxman/blob/master/img/n%3D21%20step%202%20making%20frames.png" width=600px/>
 
