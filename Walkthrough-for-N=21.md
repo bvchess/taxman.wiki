@@ -41,6 +41,7 @@ donating frame must be able to use all of its sources as selections without usin
 
 In this game frame C can give up any single one of its factors, but 9 is the best possible promotion because B cannot accept 10 and still select all of its sources.  After promoting 9, all frames are closed.
 
+I don't know of a computationally efficient way to select the optimal set of promotions.  This isn't an issue for this example, but it's this step that eventually limits the maximum size of the game this approach can handle.
 
 <img src="/bvchess/taxman/blob/master/img/n%3D21%20step%206%20find%20promotions.png" width=300px/>
 
