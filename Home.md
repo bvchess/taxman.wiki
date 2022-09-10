@@ -11,3 +11,5 @@ games (where a number is allowed to be a factor or a composite but not both). Op
 games can be found in polynomial time. Finding an optimal solution to the over-all game involves finding an optimal
 set of "promotions" that elevate a number from being used as tax in one game to being used as a move in the next game.  Identifying
 an optimal set of promotions is a [bin packing problem](https://en.wikipedia.org/wiki/Bin_packing_problem).
+
+Solutions to games n=1 to n=1000 are [here](https://raw.githubusercontent.com/bvchess/taxman/master/src/main/resources/optimal.json).
