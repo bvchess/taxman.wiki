@@ -17,4 +17,4 @@ If N is prime, then the procedure above will take N as the first move (paying 1 
 ### Generalizing
 More generally, if selecting N means there is no alternative but to omit a selection `x` from the optimal solution to N-1, then if the procedure above results in a score of `N + opt(N-1) - x`, then we know this solution is optimal.
 
-I was surprised to find that this set of techniques allows me to find an optimal solution to N based on an optimal solution to N-1 in roughly 70% of the games between 1 and 701.
+I was surprised to find that this set of techniques allows me to find an optimal solution to N based on an optimal solution to N-1 in roughly 70% of the games between 1 and 1000.
