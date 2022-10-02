@@ -6,8 +6,8 @@ Taxman is a math game designed to teach students about factors and composites.  
 In roughly 70% of cases (including all games N < 20), an optimal solution for game N can be quickly derived from the optimal solution to game N-1.
 For games where an optimal solution is not as easy to find, the program searches for the maximum possible score.
 
-The program speeds up the search process by decomposing the game into a series of simpler
-games (where a number is allowed to be a factor or a composite but not both). Optimal solutions to these simpler
+The program speeds up the search process by decomposing the game into a series of [simpler
+games](/bvchess/taxman/wiki/Taxman-Mini) (where a number is allowed to be a factor or a composite but not both). Optimal solutions to these simpler
 games can be found in polynomial time. Finding an optimal solution to the over-all game involves finding an optimal
 set of "promotions" that elevate a number from being used as tax in one game to being used as a move in the next game.  Identifying
 an optimal set of promotions is a [bin packing problem](https://en.wikipedia.org/wiki/Bin_packing_problem).
