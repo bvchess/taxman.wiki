@@ -1,8 +1,8 @@
 ### Upper Bound
-The upper bound for the optimal solution to game N, `opt(N)`, is no larger than `N + opt(N-1)`.  Since the largest value in game N is N itself, N can never be used to pay tax on some other selection because N is necessarily not a factor of any other number in the game.  If the optimal solution was any greater than `N + opt(N-1)` the player could ignore N and still score more than `opt(N-1)` which contradicts the definition of `opt(N-1)`.
+The upper bound for the optimal solution to game N, `opt(N)`, is no larger than `N + opt(N-1)`.  Since the largest value in game N is N itself, N can never be used to pay tax on some other selection because N is necessarily not a factor of any other number in the game (this is true for all numbers larger than N/2.)  If the optimal solution was any greater than `N + opt(N-1)` the player could ignore N and still score more than `opt(N-1)` which contradicts the definition of `opt(N-1)`.
 
 ### Reusing the previous solution
-The optimal solution to game N, `opt(N)`, is greater than `opt(N-1)`.  You can use an optimal solution to game N-1 to construct a potentially optimal solution to game N by inserting N into the optimal solution to game N-1 as follows:
+At the same time, `opt(N)` must be greater than `opt(N-1)`.  You can use an optimal solution to game N-1 to construct a higher scoring solution to game N as follows:
 
 Play the selections in the solution to N-1 until the point at which N's last factor is about to be claimed by the taxman, then select N, then continue playing selections from the optimal solution to N-1 so long as each selection is legal (pays at least one factor as tax.)
 
