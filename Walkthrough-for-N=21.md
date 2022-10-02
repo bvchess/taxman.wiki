@@ -1,7 +1,7 @@
 This page illustrates the algorithm at work finding an optimal solution for the game N=21.  The numbers that will eventually be selected as part of the solution are shown with a heavier ring around them.
 
 ### Step 1
-Create a graph of [maximal factors](/bvchess/taxman/wiki/Definitions#maximal-factor).
+Create a graph of [maximal factors](/bvchess/taxman/wiki/Definitions#maximal-factor).  I like to visualize these graphs with the nodes in ranks according to the number of factors each has.
 
 <img src="/bvchess/taxman/blob/master/img/n%3D21%20step%201%20make%20graph.png" width=600px/>
 
