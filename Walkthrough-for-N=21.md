@@ -22,7 +22,7 @@ Think of the frames as an ordered set of simpler but interdependent games.  (I c
 
 
 ### Step 4
-Eliminate source nodes that should not be selected within each frame.  (A frame with more sources than factors is a sure indication that one or more sources must be eliminated.)  In this game the numbers 11, 13, and 17 are eliminated from frame A because they share their only factor with 19, and therefore only one of the four can be selected.  When this step is finished, all remaining source nodes within a frame can be selected (provided they are selected in the right order.)
+Eliminate source nodes that should not be selected within each frame.  (A frame with more sources than factors is a sure indication that one or more sources must be eliminated.)  In this game the numbers 11, 13, and 17 are eliminated from frame A because they share their only factor with 19, and therefore only one of the four can be selected.  For this game the elimination step is equivalent to the well-known "take the highest prime" strategy, but for other games non-prime numbers are also sometimes eliminated. When this step is finished, all remaining source nodes within a frame can be selected (provided they are selected in the right order.)
 
 <img src="/bvchess/taxman/blob/master/img/n%3D21%20step%204%20eliminate%20impossible.png" width=650px/>
 
