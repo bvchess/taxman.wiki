@@ -10,7 +10,7 @@ The program speeds up the search process by decomposing the game into a series o
 games](/bvchess/taxman/wiki/Taxman-Mini) (where a number is allowed to be a factor or a composite but not both). Optimal solutions to these simpler
 games can be found in polynomial time. Finding an optimal solution to the over-all game involves finding an optimal
 set of "promotions" that elevate a number from being used as tax in one game to being used as a move in the next game.  Identifying
-an optimal set of promotions is a [bin packing problem](https://en.wikipedia.org/wiki/Bin_packing_problem).
+an optimal set of promotions is [NP-hard](https://arxiv.org/abs/2211.00461).
 
 A few important implications of this approach are:
 1. The game is really about choosing the numbers the player will select, not about choosing the order of play.  Ordering the moves can be done quickly after the selections are made.
