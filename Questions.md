@@ -2,4 +2,4 @@
 
 * In many cases it is possible to play an optimal game for N by adapting the optimal solution to game N-1.  When N is prime the optimal solution can always be adapted from the solution to N-1, but other than that, is there a pattern that predicts the games for which an optimal solution can be adapted from the previous solution?
 
-* I believe an optimal solution to a taxman game involves taking the maximum possible number of moves for that game, but I don't have a solid proof of this.  Are there games where a player can take more moves they'd take in an optimal game and manage to score fewer than the optimal number of points?
+* I believe an optimal solution to a taxman game involves taking the maximum possible number of moves for that game, but I don't have a solid proof of this.  Are there games where a player can take more moves they'd take in an optimal game and manage to score fewer than the optimal number of points? *October 2026 Update: disproven. In n=833 you can make 363 moves, but the optimal game is 362 moves.*
