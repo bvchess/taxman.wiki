@@ -14,7 +14,8 @@ If we apply the procedure above and achieve a score of `N + opt(N-1)` (meaning w
 ### If N is prime
 If N is prime, then the procedure above will take N as the first move (paying 1 as tax) and therefore omit what was previously the highest prime, `p`.  It's reasonably easy to see this will result in an optimal solution for game N even though it does not achieve a score of `N + opt(N-1)` instead achieving `N + opt(N-1) - p`.
 
-### Generalizing
-More generally, if selecting N means there is no better alternative than omitting a selection `x` from the optimal solution to N-1, then if the procedure above results in a score of `N + opt(N-1) - x`, then we know this solution is optimal.
+The same idea also makes N = 2p easy for any prime p. Since p can only be selected as a first move, and the solution to N-1 opens with a larger prime (there is always one between p and 2p), so p is still in the pot at the end: N can be selected last and we get lucky with a score of N + opt(N-1).
 
-I was surprised to find that this set of techniques allows me to find an optimal solution to N based on an optimal solution to N-1 in roughly 70% of the games between 1 and 1000.
+### Half are easy
+
+I was surprised to find that this set of techniques allows me to find a provably optimal solution to N based on an optimal solution to N-1 in almost half of the games between 2 and 2175 (the range I evaluated).
