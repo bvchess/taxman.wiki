@@ -6,6 +6,8 @@ Taxman is a math game designed to teach students about factors and composites.  
 In roughly 70% of cases (including all games N < 20), an optimal solution for game N can be quickly derived from the optimal solution to game N-1.  [Details here](/bvchess/taxman/wiki/Reusing-a-previous-solution).
 For games where an optimal solution is not as easy to find, the program searches for the maximum possible score.
 
+In roughly 70% of the games up to 2175 (including every game below 81), a guaranteed-optimal solution for game N can be derived from an optimal solution to game N-1 without a backtracking search. Almost half of the games need only the techniques described [here](/bvchess/taxman/wiki/Reusing-a-previous-solution).
+
 The program speeds up the search process by decomposing the game into a series of [simpler
 games](/bvchess/taxman/wiki/Taxman-Mini) (where a number is allowed to be a factor or a composite but not both). Optimal solutions to these simpler
 games can be found in polynomial time. Finding an optimal solution to the over-all game involves finding an optimal
