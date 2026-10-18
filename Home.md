@@ -15,4 +15,4 @@ A few important implications of this approach are:
 1. The game is really about choosing the numbers the player will select, not about choosing the order of play.  Ordering the moves can be done quickly after the selections are made.
 2. It isn't a computationally intensive problem to determine all of the numbers greater than N/2 that should be chosen.  The computationally intensive problem is choosing the subset of the optimal selections that are less than N/2.
 
-Solutions to games n=1 to n=1000 are [here](https://raw.githubusercontent.com/bvchess/taxman/master/src/main/resources/optimal.json).
+Solutions to games n=1 to n=1300 are [here](https://raw.githubusercontent.com/bvchess/taxman/master/results/optimal.json).
