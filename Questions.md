@@ -1,8 +1,0 @@
-* I've never seen an optimal game in which the player had to pay more than two factors of tax in order to make a selection.  Is it always true that the player should only pay one or two factors of tax for a selection, or is this an artifact of the values of N I've been exploring?  Maybe for larger values of N paying three or more factors of tax can be part of an optimal game.
-*October 2026 Update: It can happen: at N=40 there is an optimal game in which selecting 30 pays 6, 10 and 15. But for every N up to 2175 (the highest I checked) there is also an optimal game in which no selection pays more than two, so it never appears to be necessary.*
-
-* In many cases it is possible to play an optimal game for N by adapting the optimal solution to game N-1.  When N is prime the optimal solution can always be adapted from the solution to N-1, but other than that, is there a pattern that predicts the games for which an optimal solution can be adapted from the previous solution?
-*October 2026 Update: It always works when N is prime or twice a prime, and it rarely works when N is odd and not prime.*
-
-* I believe an optimal solution to a taxman game involves taking the maximum possible number of moves for that game, but I don't have a solid proof of this.  Are there games where a player can take more moves they'd take in an optimal game and manage to score fewer than the optimal number of points?
-*October 2026 Update: disproven. In n=833 you can make 363 moves, but the optimal game is 362 moves.*
